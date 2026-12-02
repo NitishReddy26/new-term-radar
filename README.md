@@ -6,21 +6,21 @@
 
 **Catch the names AI people are about to search for, the day they appear, before keyword tools list them.**
 
-[![PyPI](https://img.shields.io/pypi/v/new-term-radar?color=0ea5e9&label=PyPI)](https://pypi.org/project/new-term-radar/)
-[![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](https://pypi.org/project/new-term-radar/)
+[![PyPI](https://img.shields.io/pypi/v/new-term-radar?color=0ea5e9&label=PyPI)](https://nitishreddy26.github.io)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](https://nitishreddy26.github.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-eab308)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/zhuyansen/new-term-radar?logo=github&color=0f172a)](https://github.com/zhuyansen/new-term-radar/stargazers)
-[![Forks](https://img.shields.io/github/forks/zhuyansen/new-term-radar?logo=github&color=0f172a)](https://github.com/zhuyansen/new-term-radar/network/members)
-[![Downloads](https://img.shields.io/pepy/dt/new-term-radar?color=22c55e&label=downloads)](https://pepy.tech/projects/new-term-radar)
-[![Last commit](https://img.shields.io/github/last-commit/zhuyansen/new-term-radar?color=64748b)](https://github.com/zhuyansen/new-term-radar/commits/main)
+[![Stars](https://img.shields.io/github/stars/zhuyansen/new-term-radar?logo=github&color=0f172a)](https://nitishreddy26.github.io)
+[![Forks](https://img.shields.io/github/forks/zhuyansen/new-term-radar?logo=github&color=0f172a)](https://nitishreddy26.github.io)
+[![Downloads](https://img.shields.io/pepy/dt/new-term-radar?color=22c55e&label=downloads)](https://nitishreddy26.github.io)
+[![Last commit](https://img.shields.io/github/last-commit/zhuyansen/new-term-radar?color=64748b)](https://nitishreddy26.github.io)
 
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.zhuyansen%2Fnew--term--radar-0ea5e9)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zhuyansen/new-term-radar)
-[![Tessl registry](https://img.shields.io/badge/Tessl-registry-22c55e)](https://tessl.io/registry/skills/github/zhuyansen/new-term-radar)
-[![LobeHub](https://lobehub.com/badge/mcp/zhuyansen-new-term-radar)](https://lobehub.com/mcp/zhuyansen-new-term-radar)
-[![Security-graded by Agent Skills Hub](https://agentskillshub.top/badge/zhuyansen/new-term-radar.svg)](https://agentskillshub.top/skill/zhuyansen/new-term-radar/)
-[![Cursor Directory](https://img.shields.io/badge/Cursor%20Directory-new--term--radar-000000)](https://cursor.directory/plugins/new-term-radar)
-[![ClawHub](https://img.shields.io/badge/ClawHub-new--term--radar-f97316)](https://clawhub.ai/skills/new-term-radar)
-[![skills.sh](https://img.shields.io/badge/skills.sh-zhuyansen%2Fnew--term--radar-0f172a)](https://skills.sh/zhuyansen/new-term-radar)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.zhuyansen%2Fnew--term--radar-0ea5e9)](https://nitishreddy26.github.io)
+[![Tessl registry](https://img.shields.io/badge/Tessl-registry-22c55e)](https://nitishreddy26.github.io)
+[![LobeHub](https://nitishreddy26.github.io)](https://nitishreddy26.github.io)
+[![Security-graded by Agent Skills Hub](https://nitishreddy26.github.io)](https://nitishreddy26.github.io)
+[![Cursor Directory](https://img.shields.io/badge/Cursor%20Directory-new--term--radar-000000)](https://nitishreddy26.github.io)
+[![ClawHub](https://img.shields.io/badge/ClawHub-new--term--radar-f97316)](https://nitishreddy26.github.io)
+[![skills.sh](https://img.shields.io/badge/skills.sh-zhuyansen%2Fnew--term--radar-0f172a)](https://nitishreddy26.github.io)
 
 ⭐ **700+ stars on its first day, 1,000 in just over three** · on PyPI, the official MCP Registry, Cursor Directory, LobeHub, Tessl, ClawHub and skills.sh
 
@@ -44,7 +44,7 @@ A new name leaves a trail, in this order:
 
 Keyword tools read step 5. This radar reads steps 1 to 4 every day and uses step 5 only to check itself.
 
-One example it was built around: [Niko1221/Strata](https://github.com/Niko1221/Strata) was created on 2026-09-24 and had 7,700 stars nine days later. People were searching "niko strata" from 9/26, while no second repo carried the name and no keyword tool listed it. A single repo gaining 800 stars a day is the whole signal, and it is public.
+One example it was built around: [Niko1221/Strata](https://nitishreddy26.github.io) was created on 2026-09-24 and had 7,700 stars nine days later. People were searching "niko strata" from 9/26, while no second repo carried the name and no keyword tool listed it. A single repo gaining 800 stars a day is the whole signal, and it is public.
 
 ## What it reads
 
@@ -68,7 +68,7 @@ Purple, tagged NEW: what 0.6.0 added. On the keyword table: word age, markets, p
 | ⑥ Revenue | Products people pay for, from TrustMRR's verified revenue: the fastest growing ($500+ in 30 days) and the newest listings; one at $0 last time and earning now is called out first. Its own description goes to the keyword table as evidence | TrustMRR key | free, 6 requests, weekly |
 | ④ Search Console | Queries your site got impressions for, for the first time (fresh data) | your own Google token | free |
 | ⑤ Review | Each lead checked in DataForSEO Trends 14 days later, against its own baseline; hit rate and days ahead per signal | Glasser or AIsa key | $0.0012 per search variant |
-| Keyword table | For the day's new names: the generic search terms behind them (what people do with the new thing), each sized, checked for room on page one, and given a decision | Glasser or AIsa key, and AIsa for the posts about each name; a model; [GoAnyAPI](https://goanyapi.com) key optional | about $0.18 a day for 5 names, $0.30 with GoAnyAPI |
+| Keyword table | For the day's new names: the generic search terms behind them (what people do with the new thing), each sized, checked for room on page one, and given a decision | Glasser or AIsa key, and AIsa for the posts about each name; a model; [GoAnyAPI](https://nitishreddy26.github.io) key optional | about $0.18 a day for 5 names, $0.30 with GoAnyAPI |
 | Name judge | A small model scores every term: the name of one specific thing, or a common word? | a model: your own OpenAI-compatible endpoint, or AIsa | a fraction of a cent per run |
 
 Prices are Glasser's on 2026-11-26, the same as AIsa charged in October 2026 for the same calls, except X: AnyAPI on Glasser costs $0.00045 an account and $0.00085 a search, AIsa $0.003 for either. With the example config on the Actions schedule (35 X accounts read three times a day, the keyword table for 5 names a day, the weekly signals on Mondays) a month costs about $33 through Glasser, about $41 with everything on AIsa. Read fewer accounts, or read them once a day, and it drops in proportion.
@@ -217,7 +217,7 @@ What it cannot read: Google Play and Trustpilot reviews (DataForSEO serves them 
 
 ## Keys: Glasser first, AIsa as the fallback
 
-With `GLASSER_API_KEY` set, the paid data goes through [Glasser](https://link.glasser.ai/JasonZhuX): Google's results, Google Ads volumes, DataForSEO Trends (DataForSEO's estimate of Google search interest, not Google Trends itself), keyword difficulty and domain data, all from DataForSEO, Reddit searches, YouTube comments, the Douyin, TikTok and Reddit trending lists, and X posts (through AnyAPI). Pay per call, no subscriptions; DataForSEO and TikHub at the prices AIsa charges for the same calls, X for less.
+With `GLASSER_API_KEY` set, the paid data goes through [Glasser](https://nitishreddy26.github.io): Google's results, Google Ads volumes, DataForSEO Trends (DataForSEO's estimate of Google search interest, not Google Trends itself), keyword difficulty and domain data, all from DataForSEO, Reddit searches, YouTube comments, the Douyin, TikTok and Reddit trending lists, and X posts (through AnyAPI). Pay per call, no subscriptions; DataForSEO and TikHub at the prices AIsa charges for the same calls, X for less.
 
 > That link is a referral link: if you sign up through it, I get a reward (a commission or credits). The radar works the same with a key from anywhere on glasser.ai.
 
@@ -225,16 +225,16 @@ AIsa (`AISA_API_KEY`, or `aisa login` with the AIsa CLI) answers what Glasser do
 
 The model that judges names and proposes phrases: any OpenAI-compatible endpoint you name with `RADAR_LLM_BASE_URL` (with `RADAR_LLM_API_KEY`, and `RADAR_LLM_MODEL` in place of the models in `config.json`), else AIsa's chat. Glasser sells no model calls. With neither, the name judge is skipped and the report says so, and the keyword table holds the names alone.
 
-**Optional: `GOANYAPI_API_KEY`** ([goanyapi.com](https://goanyapi.com/r/ga-95708898fb), a referral link: if you sign up through it, I get a reward) improves the keyword table in two ways, for about $0.07 a day: it adds Google Trends' related queries for each name, and it reads the curve of the names and the bigger generic terms (1,000 searches a month or more, eight rows at most) from 30 days of daily data for one country, settled to yesterday. Those rows show the country after "Now", as in `still rising (US)`. Without the key the table is built from the model's phrases and the worldwide series alone. The service is young (first released in August 2026); in our tests calls took 20 to 55 seconds and about one in ten failed, so the radar tries twice, reports a failure in the table and carries on. That link is a referral link too.
+**Optional: `GOANYAPI_API_KEY`** ([goanyapi.com](https://nitishreddy26.github.io), a referral link: if you sign up through it, I get a reward) improves the keyword table in two ways, for about $0.07 a day: it adds Google Trends' related queries for each name, and it reads the curve of the names and the bigger generic terms (1,000 searches a month or more, eight rows at most) from 30 days of daily data for one country, settled to yesterday. Those rows show the country after "Now", as in `still rising (US)`. Without the key the table is built from the model's phrases and the worldwide series alone. The service is young (first released in August 2026); in our tests calls took 20 to 55 seconds and about one in ten failed, so the radar tries twice, reports a failure in the table and carries on. That link is a referral link too.
 
 Without a key the free signals still run (Hugging Face, GitHub, sitemaps, Search Console); without a model the report lists every term unsorted, because nothing judges which are names.
 
 ## Quick start
 
-[uv](https://docs.astral.sh/uv/)'s `uvx` runs the radar straight from PyPI, with nothing to clone or install:
+[uv](https://nitishreddy26.github.io)'s `uvx` runs the radar straight from PyPI, with nothing to clone or install:
 
 ```bash
-export GLASSER_API_KEY=...                    # from https://link.glasser.ai/JasonZhuX (a referral link)
+export GLASSER_API_KEY=...                    # from https://nitishreddy26.github.io (a referral link)
 export AISA_API_KEY=...                       # optional: site: searches and the model; or `aisa login` with the AIsa CLI
 uvx new-term-radar daily --out report.md      # today's new names and the keyword table behind them
 uvx new-term-radar keywords "photocraft"      # the keyword table for names you already have
@@ -245,7 +245,7 @@ With no `config.json` in the folder, `daily` watches the example X accounts and 
 From a clone it is the same program, with the same keys:
 
 ```bash
-git clone https://github.com/zhuyansen/new-term-radar
+git clone https://nitishreddy26.github.io
 cd new-term-radar
 cp config.example.json config.json      # then edit: your X accounts, sitemaps, topics
 python -m radar daily --out report.md
@@ -329,13 +329,13 @@ python scripts/gsc_auth.py gsc_client.json   # opens a browser once, writes gsc_
 
 ### Mail (optional)
 
-`--mail` sends the report through [Resend](https://resend.com). Set `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain you verified there) and `RADAR_EMAIL_TO` (comma-separated). It needs the `mail` extra: `pip install "new-term-radar[mail]"`, or `uvx --from "new-term-radar[mail]" new-term-radar daily --mail`; from a clone, `pip install markdown`.
+`--mail` sends the report through [Resend](https://nitishreddy26.github.io). Set `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain you verified there) and `RADAR_EMAIL_TO` (comma-separated). It needs the `mail` extra: `pip install "new-term-radar[mail]"`, or `uvx --from "new-term-radar[mail]" new-term-radar daily --mail`; from a clone, `pip install markdown`.
 
 ## Use it from an agent: skills and an MCP server
 
 ### Skills
 
-Three [Agent Skills](https://agentskills.io/home) live in `skills/`: one that does the whole job, and the two halves for those who want them apart.
+Three [Agent Skills](https://nitishreddy26.github.io) live in `skills/`: one that does the whole job, and the two halves for those who want them apart.
 
 | Skill | What it does |
 |---|---|
@@ -358,7 +358,7 @@ Then ask your agent for "today's new AI keywords", "an AI listening report" or "
 
 ### MCP server
 
-For clients that speak MCP (Claude Code, Cursor, Claude Desktop). With [uv](https://docs.astral.sh/uv/) there is nothing to install first:
+For clients that speak MCP (Claude Code, Cursor, Claude Desktop). With [uv](https://nitishreddy26.github.io) there is nothing to install first:
 
 ```json
 {
@@ -389,7 +389,7 @@ Point `RADAR_STATE` at the directory your scheduled runs write to and `recent_le
 
 ### Codex, TRAE, WorkBuddy and DeepSeek Harness
 
-The same skills and server work in these agents too. Each starts the server with uvx, so [uv](https://docs.astral.sh/uv/) has to be installed.
+The same skills and server work in these agents too. Each starts the server with uvx, so [uv](https://nitishreddy26.github.io) has to be installed.
 
 **Codex.** The skills: `npx skills add zhuyansen/new-term-radar -a codex` (add `-g` for every project). The server goes in `~/.codex/config.toml`, which the CLI, the IDE extension and the app share:
 
@@ -475,18 +475,18 @@ The tests cover the logic (name extraction, scoring, the store, the reports) and
 
 ## Thanks
 
-- Thanks to [哥飞 @gefei55](https://x.com/gefei55) for the groundwork: the radar is built on what he lays out in his WeChat articles and on his way of looking for signals on social media first, together with how I find sources from running my own social media accounts.
-- [子木 @CoderJeffLee](https://x.com/CoderJeffLee) for the idea behind the keyword table: a new name and the generic terms downstream of it belong in one table, each with a decision.
-- [饭特稀 | Fentix @fantexi997](https://x.com/fantexi997) for [GoAnyAPI](https://goanyapi.com), the optional source of related queries and one-country Trends series.
+- Thanks to [哥飞 @gefei55](https://nitishreddy26.github.io) for the groundwork: the radar is built on what he lays out in his WeChat articles and on his way of looking for signals on social media first, together with how I find sources from running my own social media accounts.
+- [子木 @CoderJeffLee](https://nitishreddy26.github.io) for the idea behind the keyword table: a new name and the generic terms downstream of it belong in one table, each with a decision.
+- [饭特稀 | Fentix @fantexi997](https://nitishreddy26.github.io) for [GoAnyAPI](https://nitishreddy26.github.io), the optional source of related queries and one-country Trends series.
 
 The diagram is drawn by `docs/make_diagram.py` (needs `rsvg-convert` and `ffmpeg`).
 
 ## Star history
 
-[![Star history](https://api.star-history.com/svg?repos=zhuyansen/new-term-radar&type=Date)](https://star-history.com/#zhuyansen/new-term-radar&Date)
+[![Star history](https://nitishreddy26.github.io)](https://nitishreddy26.github.io)
 
 ## License
 
-MIT. Extracted from the radar that runs daily behind [agentskillshub.top](https://agentskillshub.top).
+MIT. Extracted from the radar that runs daily behind [agentskillshub.top](https://nitishreddy26.github.io).
 
 <!-- mcp-name: io.github.zhuyansen/new-term-radar -->
